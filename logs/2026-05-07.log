@@ -1,0 +1,35 @@
+=== NewsQuick run: 2026-05-07 ===
+Style: journalistic
+Started: 2026-05-07 08:09:00 EDT
+---
+=== NewsQuick run: 2026-05-07 ===
+Style: journalistic
+Started: 2026-05-07 09:58:06 EDT
+---
+API Error: Stream idle timeout - partial response received
+Generated 2026-05-07.pdf · 8 stories · style: journalistic
+---
+Exit: 0
+Finished: 2026-05-07 10:01:13 EDT
+PDF: reports/2026-05-07.pdf (116624 bytes)
+
+=== NewsQuick skip: 2026-05-07 ===
+Reason: today's PDF already exists (/Users/connorunderwood/Github-Repositories/NewsQuick/reports/2026-05-07.pdf)
+At: 2026-05-07 10:11:57 EDT
+
+=== NewsQuick skip: 2026-05-07 ===
+Reason: today's PDF already exists (/Users/connorunderwood/Github-Repositories/NewsQuick/reports/2026-05-07.pdf)
+At: 2026-05-07 10:17:18 EDT
+
+=== NewsQuick skip: 2026-05-07 ===
+Reason: today's PDF already exists (/Users/connorunderwood/Github-Repositories/NewsQuick/reports/2026-05-07.pdf)
+At: 2026-05-07 10:22:18 EDT
+
+=== NewsQuick skip: 2026-05-07 ===
+Reason: today's PDF already exists (/Users/connorunderwood/Github-Repositories/NewsQuick/reports/2026-05-07.pdf)
+At: 2026-05-07 10:27:19 EDT
+
+=== NewsQuick skip: 2026-05-07 ===
+Reason: today's PDF already exists (/Users/connorunderwood/Github-Repositories/NewsQuick/reports/2026-05-07.pdf)
+At: 2026-05-07 10:32:19 EDT
+
